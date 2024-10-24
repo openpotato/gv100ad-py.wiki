@@ -10,7 +10,7 @@ This Python library is able to parse GV100AD files and make their content easily
 pip install gv100ad-py
 ```
 
-## Reading Example
+## Reading example
 
 The following example iterates through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
 
@@ -49,7 +49,7 @@ with open(file_path, 'r', encoding="utf8") as f:
             print_municipality_attributes(record)
 ```
 
-## Async Reading Example
+## Async reading example
 
 The following example iterates asynchronously through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
 
