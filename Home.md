@@ -1,13 +1,4 @@
-The [List of Municipalities (GV-ISys)](https://www.destatis.de/EN/Themes/Countries-Regions/Regional-Statistics/OnlineListMunicipalities/_inhalt.html) from [Destatis](https://www.destatis.de/) (Federal Statistical Office of Germany) lists every politically independent municipality in Germany, including variables such as:
-
-+ Official regional code (ARS) and official municipality code (AGS)
-+ Municipality name
-+ Postal code of the administrative centre of the municipality (or city)
-+ Area (km²)
-+ Number of inhabitants (total/male/female)
-+ Settlement structure categories, such as spatial planning regions or degree of urbanisation.
-
-The **GV100DA file** is a text file containing a regional breakdown with data on all regional administrative units in Germany (Federal States, administrative regions, administrative districts, associations of municipalities, and municipalities).
+The [GV100AD file](https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html) from Destatis (the German Federal Statistical Office) is part of their municipal directory system, specifically designed to provide structured data on German municipalities. This file is available in a fixed-length ASCII format, which allows for consistent data entry and processing. The GV100AD updates regularly, with monthly and quarterly releases, capturing essential information about municipalities, including geographical data and demographic statistics.
 
 This Python library is able to parse GV100AD text files and make their content easily accessible.
 
