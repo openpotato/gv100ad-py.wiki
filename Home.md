@@ -1,6 +1,6 @@
 The [GV100AD file](https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html) from Destatis (the German Federal Statistical Office) is part of their municipal directory system, specifically designed to provide structured data on German municipalities. This file is available in a fixed-length ASCII format, which allows for consistent data entry and processing. The GV100AD updates regularly, with monthly and quarterly releases, capturing essential information about municipalities, including geographical data and demographic statistics.
 
-This Python library is able to parse GV100AD text files and make their content easily accessible.
+This Python library is able to parse GV100AD files and make their content easily accessible.
 
 ## Installation
 
@@ -10,9 +10,9 @@ This Python library is able to parse GV100AD text files and make their content e
 pip install gv100ad-py
 ```
 
-## Example for reading
+## Reading example
 
-This example opens a GV100AD file, iterates through all records and prints all municipalities of Rhineland-Palatinate (Rheinland-Pfalz):
+The following example iterates through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
 
 ``` python
 from gv100ad import *
@@ -51,7 +51,7 @@ with open(file_path, 'r', encoding="utf8") as f:
 
 ## Example for async reading
 
-This example opens a GV100AD file, iterates through all records and prints all municipalities of Rhineland-Palatinate (Rheinland-Pfalz) asynchronously:
+The following example iterates asynchronously through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
 
 ``` python
 import asyncio, aiofiles
