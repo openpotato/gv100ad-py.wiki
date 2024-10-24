@@ -7,7 +7,7 @@ The [List of Municipalities (GV-ISys)](https://www.destatis.de/EN/Themes/Countri
 + Number of inhabitants (total/male/female)
 + Settlement structure categories, such as spatial planning regions or degree of urbanisation.
 
-The **GV100DA file** is a text file which containing a regional breakdown with data on all regional administrative units in Germany (Federal States, administrative regions, administrative districts, associations of municipalities, and municipalities).
+The **GV100DA file** is a text file containing a regional breakdown with data on all regional administrative units in Germany (Federal States, administrative regions, administrative districts, associations of municipalities, and municipalities).
 
 This Python library is able to parse GV100AD text files and make their content easily accessible.
 
