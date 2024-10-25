@@ -4,7 +4,7 @@ This Python library is able to parse GV100AD files and make their content easily
 
 ## Installation
 
-**gv100ad-py** is available on [PiPy](https://pypi.org/), and installation via [pip](https://pip.pypa.io/) is the recommended way to install:
+**gv100ad-py** is available on [PiPy](https://pypi.org/project/gv100ad-py/), and installation via [pip](https://pip.pypa.io/) is the recommended way to install:
 
 ```
 pip install gv100ad-py
