@@ -12,7 +12,7 @@ pip install gv100ad-py
 
 ## Reading example
 
-The following example iterates through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
+The following example iterates through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinland-Pfalz):
 
 ``` python
 from gv100ad import *
@@ -51,7 +51,7 @@ with open(file_path, 'r', encoding="utf8") as f:
 
 ## Async reading example
 
-The following example iterates asynchronously through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinhland-Pfalz):
+The following example iterates asynchronously through a GV100AD file and prints out all municipalities of Rhineland-Palatinate (Rheinland-Pfalz):
 
 ``` python
 import asyncio, aiofiles
